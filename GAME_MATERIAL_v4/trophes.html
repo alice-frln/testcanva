@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trophées</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+        <script src="js/trophe.js"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 text-slate-200 flex flex-col items-center justify-center gap-8 p-8">
+    
+    <h1 class="text-4xl font-bold mb-8">Mes Trophées</h1>
+    
+    <div class="flex flex-col items-center gap-4">
+        <div id="trophee-container" class="bg-white/10 border-2 border-white/20 rounded-2xl p-8 backdrop-blur-sm">
+            <img id="trophee-image" src="" alt="Trophée" class="w-48 h-48 object-contain">
+        </div>
+        <p id="victoires-text" class="text-2xl font-bold"></p>
+        <p id="status-text" class="text-lg text-slate-400"></p>
+    </div>
+    
+    <a href="jeu.html" class="bg-emerald-600/30 border-2 border-emerald-400/60 rounded-xl px-8 py-3 text-lg font-bold text-emerald-100 cursor-pointer backdrop-blur-sm hover:bg-emerald-500/40 hover:-translate-y-1 hover:border-emerald-300 transition-all duration-300">
+        Retour au jeu
+    </a>
+</body>
+</html>
